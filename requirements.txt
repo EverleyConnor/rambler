@@ -1,0 +1,15 @@
+# Rambler邮箱管理工具依赖包
+# 基础依赖（Python标准库，无需安装）
+# imaplib - IMAP协议支持
+# email - 邮件解析
+# re - 正则表达式
+# json - JSON处理
+# asyncio - 异步处理
+# logging - 日志记录
+# threading - 多线程支持
+# queue - 队列管理
+
+# 可选依赖（如果需要额外功能）
+# requests>=2.25.1  # HTTP请求（如果需要代理支持）
+# beautifulsoup4>=4.9.3  # HTML解析（如果需要解析HTML邮件）
+# python-dotenv>=0.19.0  # 环境变量管理
